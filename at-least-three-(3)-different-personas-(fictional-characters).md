@@ -1,0 +1,7 @@
+# PERSONA TEMPLATE
+
+Head portrait|Name  |Age |Gender |Occupation | Location |Highest level of education |Annual Income|Goals And Motivations | Challenges And Frustrations |Personalty
+|-------|------|-----| ---- | ---- | -------- | ----------------- | ------------------ |-------------|--------------|-------------|
+<[微信图片_20211112150000.png](https://i.loli.net/2021/11/12/a579tUhNxoLwHrn.png)>|Herry  |21 |Male |Collage student |Washington | Junior at University |$40000|Start doing business in the dormitory. Yahoo and Google come to buy their own websites.Rely on working to finish college and accumulate work experience.Lead the team to victory in the college football game|Low academic performance |Outgoing, enthusiastic, open, responsible, but occasionally careless|
+![微信图片_20211112150122.png](https://i.loli.net/2021/11/13/mBSGhc7upvT3ZfU.png)|Maxima |27 |Female |Write-collar workers |New York | Illustrator|$24000|Held a personal painting exhibition. Create great value for the company. | Creation meets bottleneck and her body is not very healthy | quiet and steady|
+[< a href="https://sm.ms/image/Z6Cuk1YyB7GHlOs" target="_blank">< img src="https://i.loli.net/2021/11/12/Z6Cuk1YyB7GHlOs.png" ></ a>](3)|Baldwin |25 |Male |Hotel manager |Britisher | master |¥200000 |Improve hotel performance.Improve the reputation of the hotel. Improve the quality of employees through hierarchical management.|High working intensity. There are many employees and events to manage.There are many emergencies to deal with. |Calm 、steady 、 polite and  gentle|
