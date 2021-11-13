@@ -54,7 +54,7 @@ Agile approaches
   - **Agenda Item 4:**	
 Planning & Scheduling
  - **Discussion:**
- 
+ https://github.com/Chaka6208/Group-25---2021/wiki/Gantt-chart
 
  - **Conclusions:**   
  We learned the most popular techniques for planning, estimating, and scheduling, and tried effective scheduling techniques to build and manage resources. The importance of focused more on the planning than the plan is appreciated in agile planning.
@@ -68,7 +68,7 @@ Planning & Scheduling
   - **Agenda Item 5:**	
  Documentation 
  - **Discussion:**
- 
+ ![微信图片_20211113152731.png](https://i.loli.net/2021/11/13/h8Nm59DMFeaTi2O.png)
 
  - **Conclusions:**   
 We realized the importance of best practice approaches to professional documentation and software development projects, learned about the Agile Software Development Manifesto, and learned that the documentation was being demonstrated
@@ -88,7 +88,7 @@ With the authority in the training, can better communicate with partners, stakeh
   - **Agenda Item 6:**	
 Risk & Governance
  - **Discussion:**
- 
+ https://github.com/Chaka6208/Group-25---2021/wiki/Risk-Register-template
 
  - **Conclusions:**   
 We learned the key elements of the risk management and governance framework used in software projects. The definition of governance model and project governance principles are learned. And learn and practice fork and pull requests in git hub.
@@ -105,7 +105,7 @@ We learned the key elements of the risk management and governance framework used
   - **Agenda Item 7:**	
 Process Improvements & Quality Assurance
  - **Discussion:**
- 
+ https://github.com/Chaka6208/Group-25---2021/wiki/User-Acceptance-Test-Results-template
  - **Conclusions:**
  In Week 7 we learned Process Tailoring / Hybrid Models, Kaizen, Pre-Mortem / Failure Analysis, TOC, Drum-Buffer-Rope, DoD, TDD, CI, CD.Then, we learn how to publish the website Using GitHub pages. Finally, we worked together to complete the UAT
  
